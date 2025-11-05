@@ -16,7 +16,9 @@
   `uv run python scripts/visualize_rag_tracking.py --html rag_chart.html`
 <img width="1219" height="659" alt="Screenshot 2025-11-05 152040" src="https://github.com/user-attachments/assets/db742224-09f2-4983-9fb0-6a04c185da85" />
 
-`uv run python scripts/visualize_rag_embeddings.py --html report.html`
+`uv run python scripts/visualize_rag_embeddings.py --chroma-db chroma_db_github --html report.html`
 <img width="1184" height="740" alt="Screenshot 2025-11-05 153229" src="https://github.com/user-attachments/assets/092286ac-7245-4d16-8132-0af2d04b762a" />
 
+`uv run python scripts/visualize_rag_embeddings.py --chroma-db chroma_db_github --3d  --output embedding-viz3d.png` 
+<img width="2897" height="2973" alt="embedding-viz3d" src="https://github.com/user-attachments/assets/ea88c525-62b5-4b24-a778-98f426ca89fe" />
 
