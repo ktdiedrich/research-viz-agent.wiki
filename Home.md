@@ -20,5 +20,5 @@
 <img width="1184" height="740" alt="Screenshot 2025-11-05 153229" src="https://github.com/user-attachments/assets/092286ac-7245-4d16-8132-0af2d04b762a" />
 
 `uv run python scripts/visualize_rag_embeddings.py --chroma-db chroma_db_github --3d  --output embedding-viz3d.png` 
-<img width="2897" height="2973" alt="embedding-viz3d" src="https://github.com/user-attachments/assets/ea88c525-62b5-4b24-a778-98f426ca89fe" />
+<img width="1200" height="1200" alt="embedding-viz3d" src="https://github.com/user-attachments/assets/ea88c525-62b5-4b24-a778-98f426ca89fe" />
 
