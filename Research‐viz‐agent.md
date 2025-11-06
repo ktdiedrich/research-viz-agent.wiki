@@ -1,27 +1,14 @@
-# Research-viz-agent
+# Specific Medical CV Use Cases
 
-`Research-viz-agent` is a Medical AI Research RAG Store that is a vector database that converts medical computer vision research papers and AI models into semantic embeddings for intelligent retrieval, enabling meaning-based search that finds conceptually related documents and provides evidence-based context to augment AI-generated summaries.
-
-## [Key usages](https://github.com/ktdiedrich/research-viz-agent/wiki/Key%E2%80%90usages)
-
-## Usage 
-
-* Query MCP sites for references
-
-  `uv run python -m research_viz_agent.cli "lung cancer detection"`
-
-  `uv run python -m research_viz_agent.cli "lung nodule detection"`
-
-  `uv run python -m research_viz_agent.cli "lung nodule measurement"`
-
-* Look at queries embedded in the RAG-store
-
-  `uv run python scripts/visualize_rag_tracking.py --html rag_chart.html`
-<img width="1219" height="659" alt="Screenshot 2025-11-05 152040" src="https://github.com/user-attachments/assets/db742224-09f2-4983-9fb0-6a04c185da85" />
-
-`uv run python scripts/visualize_rag_embeddings.py --chroma-db chroma_db_github --html report.html`
-<img width="1184" height="740" alt="Screenshot 2025-11-05 153229" src="https://github.com/user-attachments/assets/092286ac-7245-4d16-8132-0af2d04b762a" />
-
-`uv run python scripts/visualize_rag_embeddings.py --chroma-db chroma_db_github --3d  --output embedding-viz3d.png` 
-<img width="1200" height="1200" alt="embedding-viz3d" src="https://github.com/user-attachments/assets/ea88c525-62b5-4b24-a778-98f426ca89fe" />
-
+* Disease-Specific Knowledge Bases
+  * Build focused collections (e.g., "all lung cancer detection AI papers")
+  * Track progress in specific clinical applications
+Support clinical decision support system development
+* Modality-Specific Research
+  * Separate RAG stores for CT, MRI, X-ray, ultrasound, pathology
+  * Compare AI approaches across imaging modalities
+* Find transfer learning opportunities
+* Dataset & Benchmark Discovery
+  * Find papers describing publicly available datasets
+  * Identify standard benchmarks for your research area
+  * Track which datasets are most cited/used
