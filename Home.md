@@ -4,6 +4,7 @@
 
 A Medical AI Research RAG Store is a vector database that converts medical computer vision research papers and AI models into semantic embeddings for intelligent retrieval, enabling meaning-based search that finds conceptually related documents and provides evidence-based context to augment AI-generated summaries.
 
+Research-viz-agent also runs as a [service with an API](https://github.com/ktdiedrich/research-viz-agent/wiki/Service-Agent).
 ## Workflow 
 ```
 User Query
