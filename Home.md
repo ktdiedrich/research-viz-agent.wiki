@@ -51,7 +51,6 @@ LangChain (AI Summarization)
 `uv run python -m research_viz_agent.cli --rag-search "deep learning medical imaging" --csv output/deep-learning.csv`
 Export the result in to a spreadsheet format for convenient viewing and note taking.
 <img width="1778" height="128" alt="Screenshot 2025-11-05 163921" src="https://github.com/user-attachments/assets/7f0fde83-68fc-45a3-980d-8f9f31a292f6" />
+[deep-learning.csv](https://github.com/user-attachments/files/23378702/deep-learning.csv)
 
 Records are summarized for an AI researcher specializing in medical computer vision by the selected LLM.
-
-[deep-learning.csv](https://github.com/user-attachments/files/23378702/deep-learning.csv)
