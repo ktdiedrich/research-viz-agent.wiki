@@ -6,7 +6,7 @@ A Medical AI Research RAG Store is a vector database that converts medical compu
 
 ## Workflow 
 
-User Query
+User Query<hr>
     ↓
 MedicalCVResearchAgent (Main Coordinator)
     ↓
