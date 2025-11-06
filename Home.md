@@ -4,6 +4,8 @@
 
 ## [Key usages](https://github.com/ktdiedrich/research-viz-agent/wiki/Key%E2%80%90usages)
 
+## [Medical Computer vision use cases](https://github.com/ktdiedrich/research-viz-agent/wiki/Medical-CV-Use-Cases)
+
 ## Usage 
 
 * Query MCP sites for references
