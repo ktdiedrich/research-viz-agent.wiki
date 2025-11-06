@@ -32,3 +32,4 @@ A Medical AI Research RAG Store is a vector database that converts medical compu
 * Query the RAG-store for records
 `uv run python -m research_viz_agent.cli --rag-search "deep learning medical imaging" --csv output/deep-learning.csv`
 
+[deep-learning.csv](https://github.com/user-attachments/files/23378702/deep-learning.csv)
