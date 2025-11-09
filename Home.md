@@ -8,7 +8,7 @@ Research-viz-agent also runs as a [service with an API](https://github.com/ktdie
 
 ## Workflow 
 
-Research-viz-agent follows the agent pattern: Perception (MCP tools) → Reasoning (LLM) → Action (storing results, generating summaries) → Memory (RAG store).
+Research-viz-agent follows the agent pattern: Perception (MCP tools) → Reasoning (LLM) → Action (generating summaries, storing results) → Memory (RAG store in vector database).
 
 ```
 User Query
