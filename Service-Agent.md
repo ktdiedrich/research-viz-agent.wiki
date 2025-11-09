@@ -1,4 +1,4 @@
-# Service Agent
+# Service Agent API
 
 Research-viz-agent also runs as a service giving users access to an API.
 
